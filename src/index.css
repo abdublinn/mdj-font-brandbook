@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-commissioner: 'Commissioner', sans-serif;
+  --font-golos: 'Golos Text', sans-serif;
+  --font-manrope: 'Manrope', sans-serif;
+  --font-nunito: 'Nunito', sans-serif;
+  --font-ptserif: 'PT Serif', serif;
+  --font-rubik: 'Rubik', sans-serif;
+  --font-bitter: 'Bitter', serif;
+  --font-lora: 'Lora', serif;
+  --font-wix: 'Wix Madefor Display', sans-serif;
+  
+  --color-primary: #1a1a1a;
+  --color-accent: #ff6b35;
+  --color-muted: #6c757d;
+  --color-bg: #f8f9fa;
+  --color-success: #28a745;
+  --color-warning: #dc3545;
+  --color-vk: #0077FF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-golos);
+  background: var(--color-bg);
+  color: var(--color-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.font-commissioner { font-family: var(--font-commissioner); }
+.font-golos { font-family: var(--font-golos); }
+.font-manrope { font-family: var(--font-manrope); }
+.font-nunito { font-family: var(--font-nunito); }
+.font-ptserif { font-family: var(--font-ptserif); }
+.font-rubik { font-family: var(--font-rubik); }
+.font-bitter { font-family: var(--font-bitter); }
+.font-lora { font-family: var(--font-lora); }
+.font-wix { font-family: var(--font-wix); }
+
+.gradient-text {
+  background: linear-gradient(135deg, #1a1a1a 0%, #ff6b35 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.5s ease-out forwards;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.text-shadow {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Selection */
+::selection {
+  background: rgba(255, 107, 53, 0.3);
+  color: #1a1a1a;
+}
